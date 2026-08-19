@@ -8,7 +8,7 @@ A hands-on, reproducible engineering laboratory for **developing and demonstrati
 
 Every experiment in this laboratory follows an active, practical learning loop:
 
-$$\\text{Learn} \\longrightarrow \\text{Break} \\longrightarrow \\text{Observe} \\longrightarrow \\text{Recover} \\longrightarrow \\text{Document}$$
+$$\text{Learn} \longrightarrow \text{Break} \longrightarrow \text{Observe} \longrightarrow \text{Recover} \longrightarrow \text{Document}$$
 
 1. **Learn:** Examine the underlying Git data structures, references, and Directed Acyclic Graph (DAG) mechanics.
 2. **Break:** Intentionally induce a conflict, detached HEAD, history divergence, or accidental data loss in an isolated sandbox.
@@ -22,7 +22,7 @@ $$\\text{Learn} \\longrightarrow \\text{Break} \\longrightarrow \\text{Observe} 
 
 To ensure strict engineering credibility, every module progresses through an audited lifecycle:
 
-$$\\text{PLANNED} \\longrightarrow \\text{IMPLEMENTED} \\longrightarrow \\text{TESTING} \\longrightarrow \\text{VERIFIED}$$
+$$\text{PLANNED} \longrightarrow \text{IMPLEMENTED} \longrightarrow \text{TESTING} \longrightarrow \text{VERIFIED}$$
 
 | Status Icon | Status | Definition |
 | :--- | :--- | :--- |
@@ -61,20 +61,19 @@ $$\\text{PLANNED} \\longrightarrow \\text{IMPLEMENTED} \\longrightarrow \\text{T
 
 ---
 
+### Milestone 3: Forensics, Tagging & Automated Debugging (🟢 Verified)
+
+| ID | Experiment Title | Category | Complexity | Key Commands | Status |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **EXP-11** | [Detached HEAD State & Headless Commit Rescue](experiments/01-git-fundamentals/EXP-11-detached-head-and-recovery/README.md) | Fundamentals | Intermediate | `checkout <sha>`, `HEAD`, `branch <name> HEAD@{n}` | 🟢 Verified |
+| **EXP-12** | [Git Tags & Release History (Lightweight vs Annotated)](experiments/05-tagging-and-releases/EXP-12-git-tags-and-releases/README.md) | Releases | Intermediate | `tag -a`, `tag`, `cat-file -t`, `describe --tags` | 🟢 Verified |
+| **EXP-13** | [Remote Tracking & Branch Divergence](experiments/06-remotes-and-collaboration/EXP-13-remote-tracking-and-divergence/README.md) | Remotes | Intermediate | `remote -v`, `fetch`, `pull --rebase`, `main..origin/main` | 🟢 Verified |
+| **EXP-14** | [Git fsck & Object Forensics (Dangling Objects)](experiments/04-disaster-recovery/EXP-14-git-fsck-and-object-forensics/README.md) | Forensics | Advanced | `fsck --lost-found`, `cat-file -p`, `checkout <sha> -- <file>` | 🟢 Verified |
+| **EXP-15** | [Git bisect & Automated Bug Localization](experiments/07-debugging-and-bisect/EXP-15-git-bisect-and-bug-localization/README.md) | Debugging | Advanced | `bisect start/bad/good`, `bisect run`, `bisect reset` | 🟢 Verified |
+
+---
+
 ### Upcoming Milestones (Roadmap)
-
-<details>
-<summary><b>Milestone 3: Forensics, Tagging & Automated Debugging (⚪ Planned)</b></summary>
-
-| ID | Title | Category | Status |
-| :--- | :--- | :--- | :---: |
-| **EXP-11** | Detached HEAD State & Headless Commit Rescue | Fundamentals | ⚪ Planned |
-| **EXP-12** | Semantic Versioning & Lightweight vs Annotated Tags | Releases | ⚪ Planned |
-| **EXP-13** | Remote Tracking Branches & Upstream Synchronization | Remotes | ⚪ Planned |
-| **EXP-14** | Dangling Blob Recovery & `git fsck --lost-found` | Forensics | ⚪ Planned |
-| **EXP-15** | Automated Regression Hunting with `git bisect` | Debugging | ⚪ Planned |
-
-</details>
 
 <details>
 <summary><b>Milestone 4: Enterprise GitHub, CI/CD & Governance (⚪ Planned)</b></summary>
@@ -111,10 +110,10 @@ To validate markdown syntax, link integrity, and script validity:
 ```
 
 ### Running an Experiment Sandbox
-Each experiment contains a standalone `setup.ps1` script. For example, to set up the sandbox for EXP-06:
+Each experiment contains a standalone `setup.ps1` script. For example, to set up the sandbox for EXP-15:
 
 ```powershell
-cd experiments/02-branching-and-merging/EXP-06-merge-strategies
+cd experiments/07-debugging-and-bisect/EXP-15-git-bisect-and-bug-localization
 ./setup.ps1
 cd sandbox
 ```

@@ -9,9 +9,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Planned (Milestone 3–4)
-- Milestone 3: Forensics, Tagging & Automated Debugging (EXP-11 through EXP-15).
+### Planned (Milestone 4)
 - Milestone 4: Enterprise GitHub, CI/CD & Governance (EXP-16 through EXP-20).
+
+---
+
+## [0.3.0] - 2026-08-19
+
+### Added
+- **Verified Experiments (Milestone 3 — 100% Executed & Verified):**
+  - `EXP-11`: Detached HEAD State & Headless Commit Rescue (🟢 Verified)
+  - `EXP-12`: Git Tags & Release History (Lightweight vs Annotated) (🟢 Verified)
+  - `EXP-13`: Remote Tracking & Branch Divergence (🟢 Verified)
+  - `EXP-14`: Git fsck & Object Forensics (Dangling Objects) (🟢 Verified)
+  - `EXP-15`: Git bisect & Automated Bug Localization (🟢 Verified)
 
 ---
 
