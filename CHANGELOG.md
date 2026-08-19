@@ -1,0 +1,40 @@
+﻿# Changelog
+
+All notable changes to the **Git & GitHub Engineering Laboratory** will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+---
+
+## [Unreleased]
+
+### Planned (Milestone 2–4)
+- Milestone 2: Advanced History, Isolation & Branching (EXP-06 through EXP-10).
+- Milestone 3: Forensics, Tagging & Automated Debugging (EXP-11 through EXP-15).
+- Milestone 4: Enterprise GitHub, CI/CD & Governance (EXP-16 through EXP-20).
+
+---
+
+## [0.1.0] - 2026-08-19
+
+### Added
+- **Repository Architecture & Governance:**
+  - Initialized repository with `.editorconfig`, `.markdownlint.json`, and production `.gitignore`.
+  - Added MIT `LICENSE`, `SECURITY.md`, `CONTRIBUTING.md`, and `CHANGELOG.md`.
+  - Added GitHub Issue templates (`bug_report.md`, `experiment_proposal.md`, `documentation_improvement.md`).
+  - Added GitHub Pull Request template (`PULL_REQUEST_TEMPLATE.md`), `CODEOWNERS`, and `dependabot.yml`.
+  - Added GitHub Actions workflows for continuous integration (`ci.yml`) and secret scanning (`security-scan.yml`).
+- **Core Documentation & Guides:**
+  - Authored comprehensive `README.md` with experiment index, lifecycle definitions, and verification matrix.
+  - Authored `docs/architecture/git-internals.md` (Plumbing, DAG models, content-addressable storage).
+  - Authored `docs/guides/troubleshooting.md` (Forensic recovery recipes).
+- **Automation Tooling:**
+  - Created `scripts/run_all_checks.ps1` for local pre-commit validation.
+  - Created `scripts/verify_experiment.py` for automated sandbox test execution.
+- **Verified Experiments (Milestone 1 — 100% Executed & Verified):**
+  - `EXP-01`: Git Plumbing & Object Database Internals (🟢 Verified)
+  - `EXP-02`: Staging Area, Commits & The Three Trees Model (🟢 Verified)
+  - `EXP-03`: 3-Way Merge Conflicts & Resolution Mechanics (🟢 Verified)
+  - `EXP-04`: Interactive Rebase & Commit Hygiene (🟢 Verified)
+  - `EXP-05`: Git Reflog & Emergency Recovery of Lost Commits (🟢 Verified)

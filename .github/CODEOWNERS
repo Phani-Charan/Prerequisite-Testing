@@ -1,0 +1,10 @@
+﻿# Global default owners for all repository files
+* @maintainer
+
+# CI/CD Workflows and Automation
+/.github/workflows/ @maintainer
+/scripts/ @maintainer
+
+# Governance and Security Policies
+/SECURITY.md @maintainer
+/.github/CODEOWNERS @maintainer
