@@ -1,4 +1,4 @@
-﻿# EXP-05: Git Reflog & Lost Commit Recovery
+# EXP-05: Git Reflog & Lost Commit Recovery
 
 **Status:** 🟢 Verified  
 **Category:** Disaster Recovery & Forensics  

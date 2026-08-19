@@ -1,4 +1,4 @@
-﻿# Contributing to Git & GitHub Engineering Laboratory
+# Contributing to Git & GitHub Engineering Laboratory
 
 Thank you for contributing to the Git & GitHub Engineering Laboratory. This project is dedicated to practical, reproducible experiments that demonstrate real version control engineering and GitHub automation.
 

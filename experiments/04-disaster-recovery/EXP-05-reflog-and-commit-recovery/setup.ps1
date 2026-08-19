@@ -1,4 +1,4 @@
-﻿# EXP-05 Setup Script: Git Reflog & Lost Commit Recovery
+# EXP-05 Setup Script: Git Reflog & Lost Commit Recovery
 $ErrorActionPreference = "Stop"
 $CurrentDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $SandboxDir = Join-Path $CurrentDir "sandbox"

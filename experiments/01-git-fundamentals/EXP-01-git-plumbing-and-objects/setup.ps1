@@ -1,4 +1,4 @@
-﻿# EXP-01 Setup Script: Git Plumbing & Object Database
+# EXP-01 Setup Script: Git Plumbing & Object Database
 $ErrorActionPreference = "Stop"
 $CurrentDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $SandboxDir = Join-Path $CurrentDir "sandbox"

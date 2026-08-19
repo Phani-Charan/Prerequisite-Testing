@@ -1,4 +1,4 @@
-﻿# Git Forensic Troubleshooting & Disaster Recovery Playbook
+# Git Forensic Troubleshooting & Disaster Recovery Playbook
 
 This playbook provides actionable, step-by-step procedures for recovering from common Git emergencies and unexpected states.
 

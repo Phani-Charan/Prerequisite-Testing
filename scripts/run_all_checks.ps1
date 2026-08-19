@@ -1,4 +1,4 @@
-﻿<#
+<#
 .SYNOPSIS
     Runs local quality checks, link validation, and experiment sandbox verification.
 .DESCRIPTION
@@ -14,7 +14,7 @@ $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $RootDir = Split-Path -Parent $ScriptDir
 
 Write-Host "==========================================================" -ForegroundColor Cyan
-Write-Host "  Git & GitHub Engineering Lab — Quality & Pre-Commit Check" -ForegroundColor Cyan
+Write-Host "  Git and GitHub Engineering Lab - Quality and Pre-Commit Check" -ForegroundColor Cyan
 Write-Host "==========================================================" -ForegroundColor Cyan
 
 # 1. Run Python Verification Utility

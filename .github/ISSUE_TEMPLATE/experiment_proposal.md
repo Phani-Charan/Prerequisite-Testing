@@ -1,4 +1,4 @@
-﻿---
+---
 name: Experiment Proposal (RFC)
 about: Propose a new hands-on Git or GitHub experiment
 title: "[RFC: Experiment] "

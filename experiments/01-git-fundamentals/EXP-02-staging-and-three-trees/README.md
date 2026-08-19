@@ -1,4 +1,4 @@
-﻿# EXP-02: Staging Area & The Three Trees Model
+# EXP-02: Staging Area & The Three Trees Model
 
 **Status:** 🟢 Verified  
 **Category:** Fundamentals  

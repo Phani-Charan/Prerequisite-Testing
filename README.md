@@ -1,4 +1,4 @@
-﻿# Git & GitHub Engineering Laboratory
+# Git & GitHub Engineering Laboratory
 
 A hands-on, reproducible engineering laboratory for **developing and demonstrating practical skills** in version control architecture, Git internals, branching and merging workflows, GitHub collaboration governance, continuous integration (CI/CD), and forensic disaster recovery.
 

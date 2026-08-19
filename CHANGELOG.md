@@ -1,4 +1,4 @@
-﻿# Changelog
+# Changelog
 
 All notable changes to the **Git & GitHub Engineering Laboratory** will be documented in this file.
 

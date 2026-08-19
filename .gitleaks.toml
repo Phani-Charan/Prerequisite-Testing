@@ -1,0 +1,12 @@
+title = "Git Lab Gitleaks Configuration"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Ignore sandbox test repositories and node caches"
+paths = [
+  '''(^|/)sandbox/''',
+  '''(^|/)node_modules/''',
+  '''(^/)\.git/'''
+]

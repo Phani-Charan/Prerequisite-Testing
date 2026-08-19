@@ -1,15 +1,17 @@
-﻿name: Security & Secret Scan
+---
+name: Security & Secret Scan
 
-on:
+'on':
   push:
-    branches: [ main ]
+    branches: [main]
   pull_request:
-    branches: [ main ]
+    branches: [main]
   schedule:
-    - cron: "0 0 * * 1" # Weekly Monday at midnight UTC
+    - cron: "0 0 * * 1"  # Weekly Monday at midnight UTC
 
 permissions:
   contents: read
+  pull-requests: write
 
 jobs:
   gitleaks:

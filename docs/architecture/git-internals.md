@@ -1,4 +1,4 @@
-﻿# Git Internals: Architecture & The Object Model
+# Git Internals: Architecture & The Object Model
 
 Understanding Git at an engineering level requires looking beyond high-level "porcelain" commands (`git add`, `git commit`, `git push`) and understanding Git’s core design: **a content-addressable key-value datastore with a Directed Acyclic Graph (DAG) built on top of it.**
 

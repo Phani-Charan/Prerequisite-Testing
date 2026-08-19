@@ -1,4 +1,4 @@
-﻿"""
+"""
 Verification and Validation Utility for Git & GitHub Engineering Laboratory.
 Validates markdown links, checks experiment structure, and executes sandboxes.
 """

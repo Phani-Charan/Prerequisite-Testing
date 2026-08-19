@@ -1,4 +1,4 @@
-﻿# EXP-03: 3-Way Merge Conflicts & Resolution Mechanics
+# EXP-03: 3-Way Merge Conflicts & Resolution Mechanics
 
 **Status:** 🟢 Verified  
 **Category:** Branching & Merging  

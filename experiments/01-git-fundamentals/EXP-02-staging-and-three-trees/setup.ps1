@@ -1,4 +1,4 @@
-﻿# EXP-02 Setup Script: Staging Area & The Three Trees Model
+# EXP-02 Setup Script: Staging Area & The Three Trees Model
 $ErrorActionPreference = "Stop"
 $CurrentDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $SandboxDir = Join-Path $CurrentDir "sandbox"

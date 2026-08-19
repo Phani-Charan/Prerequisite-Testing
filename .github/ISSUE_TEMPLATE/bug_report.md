@@ -1,4 +1,4 @@
-﻿---
+---
 name: Bug Report
 about: Create a report to help us fix a defect or script issue
 title: "[BUG] "

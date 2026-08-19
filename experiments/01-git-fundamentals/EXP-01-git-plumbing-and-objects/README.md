@@ -1,4 +1,4 @@
-﻿# EXP-01: Git Plumbing & Object Database Internals
+# EXP-01: Git Plumbing & Object Database Internals
 
 **Status:** 🟢 Verified  
 **Category:** Fundamentals  

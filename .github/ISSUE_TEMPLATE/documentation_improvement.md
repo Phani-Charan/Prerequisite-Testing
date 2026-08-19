@@ -1,4 +1,4 @@
-﻿---
+---
 name: Documentation Improvement
 about: Suggest corrections or clarity enhancements to lab guides
 title: "[DOCS] "

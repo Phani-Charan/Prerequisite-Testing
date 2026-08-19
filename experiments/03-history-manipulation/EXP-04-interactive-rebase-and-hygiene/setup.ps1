@@ -1,4 +1,4 @@
-﻿# EXP-04 Setup Script: Interactive Rebase & Commit Hygiene
+# EXP-04 Setup Script: Interactive Rebase & Commit Hygiene
 $ErrorActionPreference = "Stop"
 $CurrentDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $SandboxDir = Join-Path $CurrentDir "sandbox"

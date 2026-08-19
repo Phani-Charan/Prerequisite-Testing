@@ -1,4 +1,4 @@
-﻿# EXP-03 Setup Script: 3-Way Merge Conflicts & Resolution
+# EXP-03 Setup Script: 3-Way Merge Conflicts & Resolution
 $ErrorActionPreference = "Stop"
 $CurrentDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $SandboxDir = Join-Path $CurrentDir "sandbox"

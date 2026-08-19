@@ -1,4 +1,4 @@
-﻿# EXP-04: Interactive Rebase & Commit Hygiene
+# EXP-04: Interactive Rebase & Commit Hygiene
 
 **Status:** 🟢 Verified  
 **Category:** History Manipulation  
