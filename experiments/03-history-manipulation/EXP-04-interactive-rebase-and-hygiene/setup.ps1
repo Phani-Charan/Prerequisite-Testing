@@ -41,7 +41,7 @@ try {
     git commit -m "wip: temporary debug print" | Out-Null
 
     # Commit 4: Complete auth logic
-    "def init_service():`r`n    return {'status': 'ok'}`r`n`r`ndef login_user(u, p):`r`n    return {'token': 'jwt_abc123'}" | Set-Content -Path "service.py" -Encoding utf8
+    "def init_service():`r`n    return {'status': 'ok'}`r`n`r`ndef login_user(u, p):`r`n    return {'token': 'DEMO_TOKEN_NOT_REAL'}" | Set-Content -Path "service.py" -Encoding utf8
     git add service.py
     git commit -m "feat(auth): complete token validation logic" | Out-Null
 

@@ -8,7 +8,7 @@ A hands-on, reproducible engineering laboratory for **developing and demonstrati
 
 Every experiment in this laboratory follows an active, practical learning loop:
 
-$$\text{Learn} \longrightarrow \text{Break} \longrightarrow \text{Observe} \longrightarrow \text{Recover} \longrightarrow \text{Document}$$
+$$\\text{Learn} \\longrightarrow \\text{Break} \\longrightarrow \\text{Observe} \\longrightarrow \\text{Recover} \\longrightarrow \\text{Document}$$
 
 1. **Learn:** Examine the underlying Git data structures, references, and Directed Acyclic Graph (DAG) mechanics.
 2. **Break:** Intentionally induce a conflict, detached HEAD, history divergence, or accidental data loss in an isolated sandbox.
@@ -22,7 +22,7 @@ $$\text{Learn} \longrightarrow \text{Break} \longrightarrow \text{Observe} \long
 
 To ensure strict engineering credibility, every module progresses through an audited lifecycle:
 
-$$\text{PLANNED} \longrightarrow \text{IMPLEMENTED} \longrightarrow \text{TESTING} \longrightarrow \text{VERIFIED}$$
+$$\\text{PLANNED} \\longrightarrow \\text{IMPLEMENTED} \\longrightarrow \\text{TESTING} \\longrightarrow \\text{VERIFIED}$$
 
 | Status Icon | Status | Definition |
 | :--- | :--- | :--- |
@@ -37,32 +37,31 @@ $$\text{PLANNED} \longrightarrow \text{IMPLEMENTED} \longrightarrow \text{TESTIN
 
 ## 🧪 Laboratory Experiment Matrix
 
-### Milestone 1: Core Fundamentals & Incident Recovery (All 🟢 Verified)
+### Milestone 1: Core Fundamentals & Incident Recovery (🟢 Verified)
 
-| ID | Experiment Title | Category | Complexity | Lifecycle State | Status |
+| ID | Experiment Title | Category | Complexity | Key Commands | Status |
 | :--- | :--- | :--- | :--- | :--- | :---: |
-| **EXP-01** | [Git Plumbing & Object Database Internals](experiments/01-git-fundamentals/EXP-01-git-plumbing-and-objects/README.md) | Fundamentals | Intermediate | Executed & Tested | 🟢 Verified |
-| **EXP-02** | [Staging Area & The Three Trees Model](experiments/01-git-fundamentals/EXP-02-staging-and-three-trees/README.md) | Fundamentals | Beginner | Executed & Tested | 🟢 Verified |
-| **EXP-03** | [3-Way Merge Conflicts & Resolution](experiments/02-branching-and-merging/EXP-03-merge-conflicts-and-resolution/README.md) | Branching | Intermediate | Executed & Tested | 🟢 Verified |
-| **EXP-04** | [Interactive Rebase & Commit Hygiene](experiments/03-history-manipulation/EXP-04-interactive-rebase-and-hygiene/README.md) | History | Intermediate | Executed & Tested | 🟢 Verified |
-| **EXP-05** | [Git Reflog & Lost Commit Recovery](experiments/04-disaster-recovery/EXP-05-reflog-and-commit-recovery/README.md) | Forensics | Advanced | Executed & Tested | 🟢 Verified |
+| **EXP-01** | [Git Plumbing & Object Database Internals](experiments/01-git-fundamentals/EXP-01-git-plumbing-and-objects/README.md) | Fundamentals | Intermediate | `hash-object`, `cat-file`, `write-tree`, `commit-tree` | 🟢 Verified |
+| **EXP-02** | [Staging Area & The Three Trees Model](experiments/01-git-fundamentals/EXP-02-staging-and-three-trees/README.md) | Fundamentals | Beginner | `diff`, `diff --cached`, `add -p`, `restore --staged` | 🟢 Verified |
+| **EXP-03** | [3-Way Merge Conflicts & Resolution](experiments/02-branching-and-merging/EXP-03-merge-conflicts-and-resolution/README.md) | Branching | Intermediate | `merge`, `merge-base`, `checkout --ours/--theirs`, `merge --abort` | 🟢 Verified |
+| **EXP-04** | [Interactive Rebase & Commit Hygiene](experiments/03-history-manipulation/EXP-04-interactive-rebase-and-hygiene/README.md) | History | Intermediate | `rebase -i`, `squash`, `fixup`, `reword`, `drop` | 🟢 Verified |
+| **EXP-05** | [Git Reflog & Lost Commit Recovery](experiments/04-disaster-recovery/EXP-05-reflog-and-commit-recovery/README.md) | Forensics | Advanced | `reflog`, `reset --hard`, `branch <name> HEAD@{n}` | 🟢 Verified |
+
+---
+
+### Milestone 2: Advanced History, Isolation & Branching (🟢 Verified)
+
+| ID | Experiment Title | Category | Complexity | Key Commands | Status |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **EXP-06** | [Merge Strategies (Fast-Forward, --no-ff, Squash)](experiments/02-branching-and-merging/EXP-06-merge-strategies/README.md) | Branching | Intermediate | `merge`, `merge --no-ff`, `merge --squash` | 🟢 Verified |
+| **EXP-07** | [Reset vs Revert (Soft, Mixed, Hard & Merge Reverts)](experiments/03-history-manipulation/EXP-07-reset-vs-revert/README.md) | History | Intermediate | `reset --soft/--mixed/--hard`, `revert`, `revert -m 1` | 🟢 Verified |
+| **EXP-08** | [Cherry-Pick (Selective Porting & Ranges)](experiments/03-history-manipulation/EXP-08-cherry-pick/README.md) | History | Intermediate | `cherry-pick -x`, `cherry-pick A..B`, `cherry-pick --abort` | 🟢 Verified |
+| **EXP-09** | [Git Stash (Untracked Files & Stash Branches)](experiments/04-work-in-progress-and-isolation/EXP-09-git-stash/README.md) | Isolation | Intermediate | `stash push -u`, `stash show -p`, `stash branch` | 🟢 Verified |
+| **EXP-10** | [Git Worktrees (Concurrent Multi-Branch Development)](experiments/04-work-in-progress-and-isolation/EXP-10-git-worktrees/README.md) | Isolation | Advanced | `worktree add`, `worktree list`, `worktree remove/prune` | 🟢 Verified |
 
 ---
 
 ### Upcoming Milestones (Roadmap)
-
-<details>
-<summary><b>Milestone 2: Advanced History, Isolation & Branching (⚪ Planned)</b></summary>
-
-| ID | Title | Category | Status |
-| :--- | :--- | :--- | :---: |
-| **EXP-06** | Fast-Forward vs Three-Way (`--no-ff`) Merges | Branching | ⚪ Planned |
-| **EXP-07** | Reset (`--soft`, `--mixed`, `--hard`) vs Revert | History | ⚪ Planned |
-| **EXP-08** | Cherry-Pick, Range-Picks & Conflict Porting | History | ⚪ Planned |
-| **EXP-09** | Git Stash Workflows (`push`, `pop`, `keep-index`, `-u`) | Isolation | ⚪ Planned |
-| **EXP-10** | Git Worktrees for Parallel Multitasking | Isolation | ⚪ Planned |
-
-</details>
 
 <details>
 <summary><b>Milestone 3: Forensics, Tagging & Automated Debugging (⚪ Planned)</b></summary>
@@ -112,10 +111,10 @@ To validate markdown syntax, link integrity, and script validity:
 ```
 
 ### Running an Experiment Sandbox
-Each experiment contains a standalone `setup.ps1` script. For example, to set up the sandbox for EXP-03:
+Each experiment contains a standalone `setup.ps1` script. For example, to set up the sandbox for EXP-06:
 
 ```powershell
-cd experiments/02-branching-and-merging/EXP-03-merge-conflicts-and-resolution
+cd experiments/02-branching-and-merging/EXP-06-merge-strategies
 ./setup.ps1
 cd sandbox
 ```

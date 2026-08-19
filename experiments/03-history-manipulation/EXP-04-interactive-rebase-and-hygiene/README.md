@@ -109,7 +109,7 @@ def init_service():
     return {'status': 'ok'}
 
 def login_user(u, p):
-    return {'token': 'jwt_abc123'}
+    return {'token': 'DEMO_TOKEN_NOT_REAL'}
 On branch feat/auth-service
 nothing to commit, working tree clean
 ```

@@ -9,10 +9,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Planned (Milestone 2–4)
-- Milestone 2: Advanced History, Isolation & Branching (EXP-06 through EXP-10).
+### Planned (Milestone 3–4)
 - Milestone 3: Forensics, Tagging & Automated Debugging (EXP-11 through EXP-15).
 - Milestone 4: Enterprise GitHub, CI/CD & Governance (EXP-16 through EXP-20).
+
+---
+
+## [0.2.0] - 2026-08-19
+
+### Added
+- **Verified Experiments (Milestone 2 — 100% Executed & Verified):**
+  - `EXP-06`: Merge Strategies (Fast-Forward, --no-ff, Squash) (🟢 Verified)
+  - `EXP-07`: Reset vs Revert (Soft, Mixed, Hard & Merge Reverts) (🟢 Verified)
+  - `EXP-08`: Cherry-Pick (Selective Porting & Ranges) (🟢 Verified)
+  - `EXP-09`: Git Stash (Untracked Files & Stash Branches) (🟢 Verified)
+  - `EXP-10`: Git Worktrees (Concurrent Multi-Branch Development) (🟢 Verified)
 
 ---
 
