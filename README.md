@@ -1,6 +1,6 @@
 # Git & GitHub Engineering Laboratory
 
-A hands-on, reproducible engineering laboratory for **developing and demonstrating practical skills** in version control architecture, Git internals, branching and merging workflows, GitHub collaboration governance, continuous integration (CI/CD), and forensic disaster recovery.
+A hands-on, reproducible engineering laboratory for **developing and demonstrating practical skills** in version control architecture, Git internals, branching and merging workflows, GitHub collaboration governance, continuous integration (CI/CD), security compliance, and forensic disaster recovery.
 
 ---
 
@@ -11,7 +11,7 @@ Every experiment in this laboratory follows an active, practical learning loop:
 $$\text{Learn} \longrightarrow \text{Break} \longrightarrow \text{Observe} \longrightarrow \text{Recover} \longrightarrow \text{Document}$$
 
 1. **Learn:** Examine the underlying Git data structures, references, and Directed Acyclic Graph (DAG) mechanics.
-2. **Break:** Intentionally induce a conflict, detached HEAD, history divergence, or accidental data loss in an isolated sandbox.
+2. **Break:** Intentionally induce a conflict, detached HEAD, history divergence, CI failure, secret leak, or repository disaster in an isolated sandbox.
 3. **Observe:** Inspect Git’s internal and external state using plumbing and forensic commands (`cat-file`, `status`, `diff`, `reflog`, `fsck`).
 4. **Recover:** Execute the proper Git commands to restore a clean, stable repository state.
 5. **Document:** Record the exact commands, actual verified terminal outputs, lessons learned, and failure prevention strategies.
@@ -73,20 +73,15 @@ $$\text{PLANNED} \longrightarrow \text{IMPLEMENTED} \longrightarrow \text{TESTIN
 
 ---
 
-### Upcoming Milestones (Roadmap)
+### Milestone 4: Real-World Engineering Incidents (🟢 Verified)
 
-<details>
-<summary><b>Milestone 4: Enterprise GitHub, CI/CD & Governance (⚪ Planned)</b></summary>
-
-| ID | Title | Category | Status |
-| :--- | :--- | :--- | :---: |
-| **EXP-16** | Pull Request Lifecycle, Drafts & Code Review Protocols | Governance | ⚪ Planned |
-| **EXP-17** | Issue Triage, Labels, Milestones & GitHub Projects | Project Mgmt | ⚪ Planned |
-| **EXP-18** | Branch Protection Rulesets & Status Gate Enforcement | Security | ⚪ Planned |
-| **EXP-19** | CODEOWNERS & Granular Security Boundaries | Security | ⚪ Planned |
-| **EXP-20** | Automated Release Pipeline with GitHub Actions | Automation | ⚪ Planned |
-
-</details>
+| ID | Experiment Title | Category | Complexity | Key Commands | Status |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **EXP-16** | [Repository Disaster Simulation & Full Recovery](experiments/04-disaster-recovery/EXP-16-repository-disaster-recovery/README.md) | Forensics | Advanced | `reflog show main`, `reset --hard 'main@{n}'`, `fsck --full` | 🟢 Verified |
+| **EXP-17** | [CI Failure Investigation & Recovery](experiments/08-ci-cd-and-automation/EXP-17-ci-failure-investigation/README.md) | CI/CD | Intermediate | `python ci_runner.py`, log diagnostics, conventional fix | 🟢 Verified |
+| **EXP-18** | [Secret-Leak Incident Response](experiments/09-security-and-compliance/EXP-18-secret-leak-incident-response/README.md) | Security | Advanced | `log -S`, `filter-branch`, `reflog expire`, `gc --prune=now` | 🟢 Verified |
+| **EXP-19** | [Broken Release Recovery (Tag Mispointing & Hotfix)](experiments/05-tagging-and-releases/EXP-19-broken-release-recovery/README.md) | Releases | Intermediate | `checkout -b release/2.1.x <tag>`, `tag -a v2.1.1`, `merge --no-ff` | 🟢 Verified |
+| **EXP-20** | [Multi-Developer Integration Scenario](experiments/06-remotes-and-collaboration/EXP-20-multi-developer-integration/README.md) | Remotes | Advanced | `fetch`, `rebase origin/main`, 3-way conflict merge, `push` | 🟢 Verified |
 
 ---
 
@@ -110,10 +105,10 @@ To validate markdown syntax, link integrity, and script validity:
 ```
 
 ### Running an Experiment Sandbox
-Each experiment contains a standalone `setup.ps1` script. For example, to set up the sandbox for EXP-15:
+Each experiment contains a standalone `setup.ps1` script. For example, to set up the sandbox for EXP-16:
 
 ```powershell
-cd experiments/07-debugging-and-bisect/EXP-15-git-bisect-and-bug-localization
+cd experiments/04-disaster-recovery/EXP-16-repository-disaster-recovery
 ./setup.ps1
 cd sandbox
 ```

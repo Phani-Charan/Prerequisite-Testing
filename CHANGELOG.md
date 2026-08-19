@@ -7,17 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-## [Unreleased]
+## [0.4.0] - 2026-08-19
 
-### Planned (Milestone 4)
-- Milestone 4: Enterprise GitHub, CI/CD & Governance (EXP-16 through EXP-20).
+### Added
+- **Verified Experiments (Milestone 4 — Real-World Engineering Incidents — 100% Executed & Verified):**
+  - `EXP-16`: Repository Disaster Simulation & Full Recovery (🟢 Verified)
+  - `EXP-17`: CI Failure Investigation & Recovery (🟢 Verified)
+  - `EXP-18`: Secret-Leak Incident Response (🟢 Verified)
+  - `EXP-19`: Broken Release Recovery (Tag Mispointing & Hotfix) (🟢 Verified)
+  - `EXP-20`: Multi-Developer Integration Scenario (🟢 Verified)
 
 ---
 
 ## [0.3.0] - 2026-08-19
 
 ### Added
-- **Verified Experiments (Milestone 3 — 100% Executed & Verified):**
+- **Verified Experiments (Milestone 3 — Forensics & Recovery — 100% Executed & Verified):**
   - `EXP-11`: Detached HEAD State & Headless Commit Rescue (🟢 Verified)
   - `EXP-12`: Git Tags & Release History (Lightweight vs Annotated) (🟢 Verified)
   - `EXP-13`: Remote Tracking & Branch Divergence (🟢 Verified)
@@ -29,7 +34,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [0.2.0] - 2026-08-19
 
 ### Added
-- **Verified Experiments (Milestone 2 — 100% Executed & Verified):**
+- **Verified Experiments (Milestone 2 — Advanced History & Isolation — 100% Executed & Verified):**
   - `EXP-06`: Merge Strategies (Fast-Forward, --no-ff, Squash) (🟢 Verified)
   - `EXP-07`: Reset vs Revert (Soft, Mixed, Hard & Merge Reverts) (🟢 Verified)
   - `EXP-08`: Cherry-Pick (Selective Porting & Ranges) (🟢 Verified)
@@ -54,7 +59,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Automation Tooling:**
   - Created `scripts/run_all_checks.ps1` for local pre-commit validation.
   - Created `scripts/verify_experiment.py` for automated sandbox test execution.
-- **Verified Experiments (Milestone 1 — 100% Executed & Verified):**
+- **Verified Experiments (Milestone 1 — Fundamentals — 100% Executed & Verified):**
   - `EXP-01`: Git Plumbing & Object Database Internals (🟢 Verified)
   - `EXP-02`: Staging Area, Commits & The Three Trees Model (🟢 Verified)
   - `EXP-03`: 3-Way Merge Conflicts & Resolution Mechanics (🟢 Verified)
